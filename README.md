@@ -12,7 +12,12 @@ The things I'm currently playing with to build my skills in my downtime. If you 
 * 🌐🛜 Read [RFC 9293 (Transmission Control Protocol)](https://www.rfc-editor.org/rfc/rfc9293.html)
 * 🌐🛜 Read [RFC 2616 (HyperText Transfer Protocol)](https://www.rfc-editor.org/rfc/rfc2616.html)
 
-## Section 4: Coding Skills
+## Section 4: Cybersecurity
+* 🏠💻 Bug Bounties
+  * [Hackerone](https://hackerone.com/opportunities/all)
+  * [Bugcrowd](bugcrowd.com/engagements)
+
+## Section 5: Coding Skills
 * 🏠💻 [Codewars](codewars.com)
   * Go
   * JavaScript
